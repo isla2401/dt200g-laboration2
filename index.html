@@ -45,8 +45,16 @@
 
     <!--  Huvudinnehåll -->
     <main>
-        <img class="hero-image" src="images/header.png"
-            alt="Röda, rosa och ljusblåa trähus med vita detaljer vid en vägkorsning. Marken och hustaken är täckta av frost.">
+        <picture>
+            <source srcset="images/header_small.avif 640w,
+                                images/header_medium.avif 1280w,
+                                images/header_large.avif 1920w">
+            <img srcset="images/header_small.jpg 640w,
+                                images/header_medium.jpg 1280w,
+                                images/header_large.jpg 1920w" src="images/bilserie020_edited_small.jpg"
+                alt="Röda, rosa och ljusblåa trähus med vita detaljer vid en vägkorsning. Marken och hustaken är täckta av frost."
+                loading="lazy" class="hero-image">
+        </picture>
 
         <h1>Isacs bilder</h1>
 
@@ -66,25 +74,54 @@
             <h2>Bildserie</h2>
             <div class="images-container">
                 <picture>
-                    <source 
-                        srcset="images/bilserie020_edited_small.avif 1x,
-                                images/bilserie020_edited_medium.avif 2x,
-                                images/bilserie020_edited_large.avif 3x"
+                    <source srcset="images/bilserie020_edited_small.avif 500w,
+                                images/bilserie020_edited_medium.avif 1000w,
+                                images/bilserie020_edited_large.avif 1500w" sizes="(max-width: 600px) 100vw, 243px"
                         type="image/avif">
-
-                    <img 
-                        src="images/bilserie020_edited_medium.jpg" 
-                        srcset="images/bilserie020_edited_small.jpg 1x,
-                                images/bilserie020_edited_medium.jpg 2x,
-                                images/bilserie020_edited_large.jpg 3x"
-                        alt="En röd brandbil med gula detaljer framför ett lägenhetshus. Fotot är svartvitt men branbilen är färglagd.">
+                    <img srcset="images/bilserie020_edited_small.jpg 500w,
+                                images/bilserie020_edited_medium.jpg 1000w,
+                                images/bilserie020_edited_large.jpg 1500w" sizes="(max-width: 600px) 100vw, 243px"
+                        src="images/bilserie020_edited_small.jpg"
+                        alt="En röd brandbil med gula detaljer framför ett lägenhetshus. Fotot är svartvitt men branbilen är färglagd."
+                        loading="lazy" width="500" height="667">
                 </picture>
-                <img src="images/bilserie018_edited.jpg"
-                    alt="Fem färgglada hus på smögenbryggan. Framför husen syns vatten och fyra stycken mindre båtar.">
-                <img src="images/bilserie014_edited.jpg"
-                    alt="Kupolen på kyrkan Santa Maria delle Grazie mot en blå himmel. ">
-                <img src="images/bilserie008_edited.jpg"
-                    alt="En dykare iklädd grå våtdräkt och gult cyklop hållandes i ett rep under vattnet.">
+                <picture>
+                    <source srcset="images/bilserie018_edited_small.avif 500w,
+                                images/bilserie018_edited_medium.avif 1000w,
+                                images/bilserie018_edited_large.avif 1500w" sizes="(max-width: 600px) 100vw, 495px"
+                        type="image/avif">
+                    <img srcset="images/bilserie018_edited_small.jpg 500w,
+                                images/bilserie018_edited_medium.jpg 1000w,
+                                images/bilserie018_edited_large.jpg 1500w" sizes="(max-width: 600px) 100vw, 495px"
+                        src="images/bilserie018_edited_small.jpg"
+                        alt="Fem färgglada hus på smögenbryggan. Framför husen syns vatten och fyra stycken mindre båtar."
+                        loading="lazy" width="500" height="320">
+                </picture>
+                <picture>
+                    <source srcset="images/bilserie014_edited_small.avif 500w,
+                                images/bilserie014_edited_medium.avif 1000w,
+                                images/bilserie014_edited_large.avif 1500w" sizes="(max-width: 600px) 100vw, 243px"
+                        type="image/avif">
+                    <img srcset="images/bilserie014_edited_small.jpg 500w,
+                                images/bilserie014_edited_medium.jpg 1000w,
+                                images/bilserie014_edited_large.jpg 1500w" sizes="(max-width: 600px) 100vw, 243px"
+                        src="images/bilserie014_edited_small.jpg"
+                        alt="Kupolen på kyrkan Santa Maria delle Grazie mot en blå himmel." loading="lazy" width="500"
+                        height="667">
+                </picture>
+                <picture>
+                    <source srcset="images/bilserie008_edited_small.avif 500w,
+                                images/bilserie008_edited_medium.avif 1000w,
+                                images/bilserie008_edited_large.avif 1500w" sizes="(max-width: 600px) 100vw, 356px"
+                        type="image/avif">
+                    <img srcset="images/bilserie008_edited_small.jpg 500w,
+                                images/bilserie008_edited_medium.jpg 1000w,
+                                images/bilserie008_edited_large.jpg 1500w" sizes="(max-width: 600px) 100vw, 356px"
+                        src="images/bilserie008_edited_small.jpg"
+                        alt="En dykare iklädd grå våtdräkt och gult cyklop hållandes i ett rep under vattnet."
+                        loading="lazy" width="500" height="448">
+                </picture>
+
             </div>
         </section>
     </main>

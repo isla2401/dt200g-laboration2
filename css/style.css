@@ -126,7 +126,7 @@ main {
 	flex: 1;
 }
 
-main > *:not(.hero-image) {
+main > *:not(picture) {
 	padding: 0 var(--spacing-edge); /* Padding på allt utom hero */
 }
 
@@ -157,6 +157,7 @@ main section {
 
 .images-container img {
 	border: 5px solid var(--color-1);
+	height: auto;
 }
 
 /* ----------------- MAIN - BILDREDIGERING ----------------- */
@@ -272,6 +273,7 @@ footer {
 
 	.images-container img {
 		height: 20rem;
+		width: auto;
 	}
 
 	/* ----------------- MAIN - BILDREDIGERING ----------------- */
