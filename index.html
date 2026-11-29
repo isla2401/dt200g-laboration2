@@ -56,7 +56,7 @@
             <p>Syftet med denna uppgift var lära sig grunderna i digital bildbehandling. Målet var att
                 skapa en webbplats med ett antal bilder som skulle behandlas för att se
                 enhetliga ut med varandra och webbplatsen. För att uppnå detta har jag valt ett relativt kallt färgtema
-                till webbplatsen, och färgkorrigerat bilderna för att få en kall turkos/blå nyans. 
+                till webbplatsen, och färgkorrigerat bilderna för att få en kall turkos/blå nyans.
                 För att redigera bilderna har jag använt programmet Photopea.
             </p>
         </section>
@@ -65,11 +65,24 @@
         <section>
             <h2>Bildserie</h2>
             <div class="images-container">
-                <img src="images/bilserie020_edited.jpg"
-                    alt="En röd brandbil med gula detaljer framför ett lägenhetshus. Fotot är svartvitt men branbilen är färglagd.">
+                <picture>
+                    <source 
+                        srcset="images/bilserie020_edited_small.avif 1x,
+                                images/bilserie020_edited_medium.avif 2x,
+                                images/bilserie020_edited_large.avif 3x"
+                        type="image/avif">
+
+                    <img 
+                        src="images/bilserie020_edited_medium.jpg" 
+                        srcset="images/bilserie020_edited_small.jpg 1x,
+                                images/bilserie020_edited_medium.jpg 2x,
+                                images/bilserie020_edited_large.jpg 3x"
+                        alt="En röd brandbil med gula detaljer framför ett lägenhetshus. Fotot är svartvitt men branbilen är färglagd.">
+                </picture>
                 <img src="images/bilserie018_edited.jpg"
                     alt="Fem färgglada hus på smögenbryggan. Framför husen syns vatten och fyra stycken mindre båtar.">
-                <img src="images/bilserie014_edited.jpg" alt="Kupolen på kyrkan Santa Maria delle Grazie mot en blå himmel. ">
+                <img src="images/bilserie014_edited.jpg"
+                    alt="Kupolen på kyrkan Santa Maria delle Grazie mot en blå himmel. ">
                 <img src="images/bilserie008_edited.jpg"
                     alt="En dykare iklädd grå våtdräkt och gult cyklop hållandes i ett rep under vattnet.">
             </div>
