@@ -190,12 +190,14 @@ main section {
 
 .image-edit-container img {
 	width: 100%;
+	height: auto;
 }
 
 /* ----------------- MAIN - OM MIG ----------------- */
 
 .portrait-image {
 	max-height: 20rem;
+	height: auto;
 	margin: 3rem 0;
 	padding-top: 0.5rem; /* Mellanrum mellan huvud och ram */
 	border: 10px solid var(--color-1);
