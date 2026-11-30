@@ -74,6 +74,8 @@ header .logo-button-container {
 /* Länk på logga */
 header .logo-link {
 	width: 30%;
+	min-width: 5rem;
+	max-width: 8rem;
 }
 
 header .logo {
@@ -84,8 +86,7 @@ header .logo {
 header button {
 	border: none;
 	padding: 0;
-	height: 10%;
-	width: 10%;
+	width: 2.5rem;
 	background-color: transparent;
 }
 
@@ -123,6 +124,9 @@ header li a {
 
 header li.current {
 	background-color: var(--color-5);
+	text-decoration: underline;
+	text-underline-offset: 6px;
+	text-decoration-thickness: 2px;
 }
 
 /* ================================= MAIN ================================= */
